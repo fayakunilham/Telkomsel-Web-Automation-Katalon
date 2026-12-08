@@ -32,27 +32,33 @@ This project focuses on automating functional testing of the Telkomsel website, 
 ```text
 Telkomsel-Web-Automation-Katalon/
 │
-├── .settings/
+├── .settings/                  # Project-specific IDE settings
 │
 ├── Include/
-│ └── config/
+│   └── config/                 # Project configuration files
 │
 ├── Keywords/
-│ └── screenshot/
-│ ├── Object Repository/
-│ └── Page_Beranda Telkomsel/
-│ ├── Profiles/
-│ ├── Scripts/
-│ └── Login/
-│ ├── Login_SIMPATI/
-│ └── Main_Login/
-│ ├── Test Cases/
-│ └── Login/
-│ ├── settings/
-│ ├── .gitignore
-├── build.gradle
-├── console.properties
-└── Telkomsel Web.prj
+│   └── screenshot/             # Custom keywords and screenshot utilities
+│
+├── Object Repository/
+│   └── Page_Beranda Telkomsel/ # Stored web elements (buttons, fields, links)
+│
+├── Profiles/                   # Test execution profiles and configurations
+│
+├── Scripts/
+│   └── Login/
+│       ├── Login_SIMPATI/      # SIMPATI login automation scripts
+│       └── Main_Login/         # Main login automation scripts
+│
+├── Test Cases/
+│   └── Login/                  # Login test scenarios and test cases
+│
+├── settings/                   # Project execution settings
+│
+├── .gitignore                  # Specifies files ignored by Git
+├── build.gradle                # Gradle build configuration
+├── console.properties          # Console execution properties
+└── Telkomsel Web.prj           # Main Katalon Studio project file
 ```
 
 ## 🧪 Testing Scope
