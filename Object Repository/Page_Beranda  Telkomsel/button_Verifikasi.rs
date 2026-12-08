@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Verifikasi</name>
+   <tag></tag>
+   <elementGuidId>f0228a2b-994d-4b5b-97f8-8921bfd85a8a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='button']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = ' Verifikasi ' or . = ' Verifikasi ') and @ref_element = 'Object Repository/Page_Beranda  Telkomsel/iframe_My_login__iframe']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>0783db5c-9ede-4604-9adb-8d4c017725d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>7f114f2f-da49-41d6-a870-baab955faecd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full py-3 px-4 text-base font-poppins-semibold rounded-full transition-all flex items-center justify-center gap-2 bg-[#DAE0E9] text-[#9CA9B9] cursor-not-allowed</value>
+      <webElementGuid>d56e6cf0-c25e-481e-bb02-5b08b082fc62</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Verifikasi </value>
+      <webElementGuid>a6d1a65b-77ae-4e53-893f-ec94a763592c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/div[@class=&quot;flex items-center justify-center w-full&quot;]/div[@class=&quot;w-full&quot;]/app-verify[1]/div[@class=&quot;flex flex-col gap-4&quot;]/div[@class=&quot;container pt-14 pb-6 bg-white rounded-3xl max-w-[640px] mx-auto&quot;]/div[@class=&quot;flex flex-col items-center gap-4 sm:gap-6 p-4 sm:p-6&quot;]/button[@class=&quot;w-full py-3 px-4 text-base font-poppins-semibold rounded-full transition-all flex items-center justify-center gap-2 bg-[#DAE0E9] text-[#9CA9B9] cursor-not-allowed&quot;]</value>
+      <webElementGuid>fde2de54-8e30-45a8-8c07-cea07d70492b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Page_Beranda  Telkomsel/iframe_My_login__iframe</value>
+      <webElementGuid>392e3891-0761-4b74-9e72-6ec5669ef6cf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='button']</value>
+      <webElementGuid>f09c5c76-1e8b-46e7-89e1-1b37a1ff63fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Verifikasi OTP'])[2]/following::button[1]</value>
+      <webElementGuid>872bdeab-8e2b-4317-9f8c-b67f53956dd0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Verifikasi']/parent::*</value>
+      <webElementGuid>1b817031-065f-43d8-bd62-f68e8e0d3ad0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button</value>
+      <webElementGuid>02b22bd4-6715-46c3-90a9-2556aad5f14d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = ' Verifikasi ' or . = ' Verifikasi ')]</value>
+      <webElementGuid>0d734b61-d665-4cdf-a045-920d9ca7003c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

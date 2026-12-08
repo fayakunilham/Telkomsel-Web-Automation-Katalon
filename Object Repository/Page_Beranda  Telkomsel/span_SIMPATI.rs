@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_SIMPATI</name>
+   <tag></tag>
+   <elementGuidId>a63e242a-394b-4e86-a90f-90e397a9422c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='EN'])[2]/following::span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.service-badge</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>fd04fcf8-fc72-473c-85d5-302e7e10ba28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>service-badge</value>
+      <webElementGuid>70cf3785-f617-4667-bf28-891d325aa9a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> SIMPATI </value>
+      <webElementGuid>a2bf61e5-0c20-42d8-8722-53f17d021e12</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/app-provider-layout[1]/div[@class=&quot;provide-layout&quot;]/div[@class=&quot;provide-inner&quot;]/aside[@class=&quot;sidebar&quot;]/app-monitoring-card[1]/div[@class=&quot;monitoring-card&quot;]/div[@class=&quot;monitoring-card-content&quot;]/div[@class=&quot;top-section&quot;]/div[@class=&quot;header-row&quot;]/span[@class=&quot;service-badge&quot;]</value>
+      <webElementGuid>1caa124c-8cb8-4f96-a612-99349d95ed37</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EN'])[2]/following::span[2]</value>
+      <webElementGuid>dc53ed7b-7ecb-4b64-8313-83584010eebc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ID'])[2]/following::span[3]</value>
+      <webElementGuid>a56e21f7-272d-416e-a834-e4c635d985e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Aktif hingga 19 Des 2026'])[1]/preceding::span[1]</value>
+      <webElementGuid>a6785e48-bd94-444d-a7b3-eb5ab8a861df</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pulsa'])[1]/preceding::span[2]</value>
+      <webElementGuid>bee5b080-572d-47b6-9265-be5ac52cab90</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/span[2]</value>
+      <webElementGuid>60fcad46-87b1-4f99-802b-04c7ab008df6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' SIMPATI ' or . = ' SIMPATI ')]</value>
+      <webElementGuid>a140bc92-5574-4bf2-a731-2ee5fc15e1fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

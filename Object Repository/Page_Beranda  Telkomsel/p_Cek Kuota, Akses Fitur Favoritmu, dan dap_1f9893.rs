@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Cek Kuota, Akses Fitur Favoritmu, dan dap_1f9893</name>
+   <tag></tag>
+   <elementGuidId>3e5d57b1-0967-4388-b297-bfe0a9958713</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//p[@id='enter-identifier-subtitle']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#enter-identifier-subtitle</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>1e41c92b-864c-400e-8c69-5b4a24ba610c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>enter-identifier-subtitle</value>
+      <webElementGuid>b6171593-a0a0-4e1b-94ca-4706c11aac68</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-sm sm:text-base text-[#757F90] font-poppins-regular m-0 leading-5</value>
+      <webElementGuid>f0ef7e8a-8186-4063-bd32-6a46e944babb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Cek Kuota, Akses Fitur Favoritmu, dan dapatkan Penawaran Menarik! </value>
+      <webElementGuid>e63b8ca4-2a92-49e9-84b2-b5b9e50386f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;enter-identifier-subtitle&quot;)</value>
+      <webElementGuid>865dbfe9-c983-402d-9522-20110afd5aea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Page_Beranda  Telkomsel/iframe_My_login__iframe</value>
+      <webElementGuid>39eaa7a8-20a4-44df-ac41-5653d1603335</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//p[@id='enter-identifier-subtitle']</value>
+      <webElementGuid>f2aa3a02-ac0f-4c79-964d-1ed1a241a44a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='enter-identifier-header']/p</value>
+      <webElementGuid>16ecc6d5-4874-4491-92fd-52bb367b2c39</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Masuk ke Akun SIMPATI'])[1]/following::p[1]</value>
+      <webElementGuid>6cca810c-e0c9-435c-b463-b75ddd36a836</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Masuk'])[1]/preceding::p[1]</value>
+      <webElementGuid>06016624-d7e5-41f2-a2c6-0fdf25547be2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Masuk dengan Layanan Lain'])[1]/preceding::p[1]</value>
+      <webElementGuid>4a6a79a9-7ae7-4723-b4f0-0c2e528fdae3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Cek Kuota, Akses Fitur Favoritmu, dan dapatkan Penawaran Menarik!']/parent::*</value>
+      <webElementGuid>aceaae12-7531-4e1b-ba83-b92594f1680a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//p</value>
+      <webElementGuid>4142ea8f-d546-4d40-be22-d7eb50e2858f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'enter-identifier-subtitle' and (text() = ' Cek Kuota, Akses Fitur Favoritmu, dan dapatkan Penawaran Menarik! ' or . = ' Cek Kuota, Akses Fitur Favoritmu, dan dapatkan Penawaran Menarik! ')]</value>
+      <webElementGuid>ac4cb1c6-0460-47ef-ad9b-cbc6efbfdaf6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Download MyTelkomsel</name>
+   <tag></tag>
+   <elementGuidId>e5a1adcd-fb12-457f-8ea4-3ba40a6dcd9e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='page-wrapper']/section/div/div/button/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>2a0d3082-bfd0-4056-be8a-bb2a211c5f0a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Download MyTelkomsel</value>
+      <webElementGuid>adbb52f6-7552-4b31-ab4a-6617efcd4b59</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-wrapper&quot;)/section[@class=&quot;header-revamp-intro&quot;]/div[@class=&quot;header-revamp-intro__inner&quot;]/div[@class=&quot;header-revamp-intro__meta&quot;]/button[@class=&quot;header-revamp-intro__meta__download-app&quot;]/span[1]</value>
+      <webElementGuid>82abe576-f93a-4828-baa2-c0cacb7fb737</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='page-wrapper']/section/div/div/button/span</value>
+      <webElementGuid>fc2de20d-8918-4fcd-b65e-aca131c585ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tentang Kami'])[1]/following::span[1]</value>
+      <webElementGuid>6e38990a-238f-4160-b1cc-d0685d7fa3a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Enterprise'])[1]/following::span[1]</value>
+      <webElementGuid>be52e724-8bca-4c56-aa79-e40f245ed47e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Beli Paket'])[1]/preceding::span[1]</value>
+      <webElementGuid>09f80386-ee15-422a-8800-9655a35f30dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='dan lainnya di MyTelkomsel!'])[1]/preceding::span[1]</value>
+      <webElementGuid>6ac3f29f-cdc7-429d-b973-09486e68eb88</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Download MyTelkomsel']/parent::*</value>
+      <webElementGuid>1fd60ee7-92f9-4f9c-aaf6-424e7cc28784</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span</value>
+      <webElementGuid>851058c6-3939-4c2f-994e-094e1fe129b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Download MyTelkomsel' or . = 'Download MyTelkomsel')]</value>
+      <webElementGuid>802e2501-614c-4ff3-bacb-020178fdd5fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Masuk ke SIMPATI</name>
+   <tag></tag>
+   <elementGuidId>42028d1f-9917-48d8-a7e6-3b7e36c285b7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='button']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3ed94876-3e4d-4e93-913d-607182d31003</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>03a1717f-abd6-4d6e-86fc-be0b40ecd666</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center w-full p-4 bg-white border border-[#dae0e9] rounded-2xl cursor-pointer text-left transition-colors duration-200 hover:bg-gray-50</value>
+      <webElementGuid>a7099310-6678-49f2-a180-f21eb8f274e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Masuk ke SIMPATI</value>
+      <webElementGuid>90c7ff7f-9245-461a-90e8-b38a6a1179cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/div[@class=&quot;flex items-center justify-center w-full&quot;]/div[@class=&quot;w-full&quot;]/app-select-service[1]/div[@class=&quot;container flex max-w-[640px] flex-col mx-auto py-6 sm:pt-16 sm:px-6 sm:pb-6 px-4 pb-8 bg-white box-border&quot;]/div[@class=&quot;flex flex-col gap-3&quot;]/app-service-card[1]/button[@class=&quot;flex items-center w-full p-4 bg-white border border-[#dae0e9] rounded-2xl cursor-pointer text-left transition-colors duration-200 hover:bg-gray-50&quot;]</value>
+      <webElementGuid>315e69ae-0a31-4265-9fd0-2d42f863b55f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Page_Beranda  Telkomsel/iframe_My_login__iframe</value>
+      <webElementGuid>8506d13d-301e-4373-879e-96d51b93ad01</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='button']</value>
+      <webElementGuid>255d0acb-04b8-42f3-a46a-104b050ed15a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Masuk ke Akun Telkomsel'])[1]/following::button[1]</value>
+      <webElementGuid>e37447fd-d0a2-40fb-a4ad-22c2724e28bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Masuk ke Halo'])[1]/preceding::button[1]</value>
+      <webElementGuid>1ba8b0b1-7b0a-43fb-bd06-fd792bf329ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button</value>
+      <webElementGuid>b5b63c98-c909-4ba0-85c1-e3dd875db33e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Masuk ke SIMPATI' or . = 'Masuk ke SIMPATI')]</value>
+      <webElementGuid>50699dab-964f-4195-b238-e2f972f7eb3b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
